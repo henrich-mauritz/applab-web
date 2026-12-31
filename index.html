@@ -36,7 +36,7 @@ footer strong { color: var(--text); }
 <div class="page">
   <header>
     <span class="brand">Applab</span>
-    <a href="mailto:henrich@applab.sk">Contact</a>
+    <a id="contact" href="#">Contact</a>
   </header>
   <main>
     <h1>We make mobile apps.</h1>
@@ -57,10 +57,16 @@ footer strong { color: var(--text); }
     </address>
     <div>
       Company ID (IČO): 53153847<br>
-      Mestský súd Bratislava III, Sro/146991/B<br>
-      <a href="mailto:henrich@applab.sk">henrich@applab.sk</a>
+      Mestský súd Bratislava III, Sro/146991/B
     </div>
   </footer>
 </div>
+<script>
+// The address is put together on click, so scrapers do not find it in the page.
+document.getElementById('contact').addEventListener('click', function (event) {
+  event.preventDefault();
+  location.href = 'mailto:' + ['henrich', 'applab.sk'].join(String.fromCharCode(64));
+});
+</script>
 </body>
 </html>
