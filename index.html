@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Applab – mobile apps</title>
+<meta name="description" content="Applab s.r.o. makes mobile apps in Bratislava. Workout is coming soon to iPhone and Android.">
+<link rel="canonical" href="https://applab.sk/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23101312'/%3E%3Ctext x='16' y='23' font-family='Helvetica,Arial,sans-serif' font-size='20' font-weight='700' fill='%23fff' text-anchor='middle'%3EA%3C/text%3E%3C/svg%3E">
+<style>
+:root { --text: #101312; --muted: #5C635F; --line: #E4E7E5; --accent: #C2340A; }
+* { box-sizing: border-box; }
+body { margin: 0; background: #fff; color: var(--text); font: 17px/1.5 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+.page { max-width: 880px; min-height: 100vh; min-height: 100svh; margin: 0 auto; padding: 32px 24px; display: flex; flex-direction: column; }
+header { display: flex; justify-content: space-between; align-items: center; gap: 16px; }
+.brand { font-size: 19px; font-weight: 700; }
+a { color: inherit; text-underline-offset: 4px; }
+header a { padding: 10px 0; }
+h1 { margin: 88px 0 56px; max-width: 12ch; font-size: clamp(44px, 9vw, 80px); line-height: 1.02; letter-spacing: -0.04em; text-wrap: balance; }
+.app { display: grid; grid-template-columns: 260px 1fr; gap: 40px; align-items: center; padding: 40px 0; border-block: 1px solid var(--line); }
+.app img { display: block; width: 100%; height: auto; }
+.soon { margin: 0; font-weight: 600; color: var(--accent); }
+h2 { margin: 2px 0 10px; font-size: 36px; line-height: 1.15; letter-spacing: -0.03em; }
+.app p:last-child { margin: 0; max-width: 42ch; color: var(--muted); }
+footer { margin-top: auto; padding-top: 64px; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 24px; font-size: 15px; color: var(--muted); }
+address { font-style: normal; }
+footer strong { color: var(--text); }
+@media (max-width: 640px) {
+  h1 { margin: 56px 0 40px; }
+  .app { grid-template-columns: 1fr; gap: 16px; padding: 24px 0 32px; }
+  .app img { width: 200px; }
+}
+</style>
+</head>
+<body>
+<div class="page">
+  <header>
+    <span class="brand">Applab</span>
+    <a href="mailto:henrich@applab.sk">Contact</a>
+  </header>
+  <main>
+    <h1>We make mobile apps.</h1>
+    <section class="app" aria-labelledby="workout">
+      <img src="workout.svg" width="240" height="240" alt="Illustration of a person doing a bench press">
+      <div>
+        <p class="soon">Coming soon</p>
+        <h2 id="workout">Workout</h2>
+        <p>Plan your week at home, then tick off sets in the gym. The app works out your next weight. For iPhone and Android.</p>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <address>
+      <strong>Applab s.r.o.</strong><br>
+      Pod Vtáčnikom 10<br>
+      831 01 Bratislava, Slovakia
+    </address>
+    <div>
+      Company ID (IČO): 53153847<br>
+      Mestský súd Bratislava III, Sro/146991/B<br>
+      <a href="mailto:henrich@applab.sk">henrich@applab.sk</a>
+    </div>
+  </footer>
+</div>
+</body>
+</html>
